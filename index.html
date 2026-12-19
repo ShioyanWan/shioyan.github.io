@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShioyanWan · الصفحة الشخصية</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111c33;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #a78bfa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", "Noto Naskh Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
+      background: radial-gradient(circle at 80% 0%, #1e293b 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.9;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 72px 24px 48px; }
+    header { text-align: center; margin-bottom: 48px; }
+    .avatar {
+      width: 112px; height: 112px; border-radius: 50%;
+      margin: 0 auto 20px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 44px; font-weight: 700; color: #0f172a;
+    }
+    h1 { font-size: 2.2rem; letter-spacing: 0.5px; }
+    .tagline { color: var(--muted); margin-top: 6px; }
+    .tags { margin-top: 16px; }
+    .tags span {
+      display: inline-block; margin: 4px;
+      padding: 2px 12px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12); color: var(--accent);
+      font-size: 0.85rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid rgba(148, 163, 184, 0.15);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+    }
+    section p + p { margin-top: 12px; }
+    h2 { font-size: 1.2rem; margin-bottom: 16px; color: var(--accent); }
+    .grid {
+      display: grid; gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(167, 139, 250, 0.25);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .card h3 { font-size: 1.02rem; margin-bottom: 6px; color: var(--accent2); }
+    .card p { color: var(--muted); font-size: 0.93rem; }
+    ul.list { list-style: none; }
+    ul.list li { padding: 6px 0; padding-right: 22px; position: relative; }
+    ul.list li::before {
+      content: ""; position: absolute; right: 0; top: 17px;
+      width: 8px; height: 8px; border-radius: 50%; background: var(--accent2);
+    }
+    .item { display: flex; gap: 16px; padding: 10px 0; }
+    .item + .item { border-top: 1px dashed rgba(148, 163, 184, 0.2); }
+    .dot {
+      flex: none; width: 10px; height: 10px; border-radius: 50%;
+      background: var(--accent2); margin-top: 11px;
+    }
+    .item strong { display: block; }
+    .item span { color: var(--muted); font-size: 0.95rem; }
+    .links a {
+      display: inline-block; margin: 4px 0 4px 8px;
+      padding: 6px 14px; border-radius: 999px;
+      border: 1px solid var(--accent); color: var(--accent);
+      text-decoration: none; font-size: 0.95rem;
+      transition: background 0.2s, color 0.2s;
+    }
+    .links a:hover { background: var(--accent); color: var(--bg); }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">S</div>
+      <h1>ShioyanWan</h1>
+      <p class="tagline">مهتمّ بالذكاء المتجسّد والبنية التحتية للذكاء الاصطناعي</p>
+      <div class="tags">
+        <span>الذكاء المتجسّد</span>
+        <span>الروبوتات</span>
+        <span>البنية التحتية للذكاء الاصطناعي</span>
+        <span>الحوسبة الموزّعة</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>نبذة عني</h2>
+      <p>مرحبًا! تخرّجت من جامعة هاربين التجارية، وأعمل حاليًا في شركة أنغتاي للذكاء الاصطناعي (شنتشن) المحدودة.</p>
+      <p>أهتمّ بشكل خاص بالذكاء المتجسّد: كيف يمكن للآلات أن تدرك العالم الحقيقي، وتفهمه، وتتفاعل معه بأمان ومرونة. وأؤمن بأن الوصول إلى ذلك يحتاج إلى بنية تحتية قوية للذكاء الاصطناعي، من التدريب واسع النطاق إلى الاستدلال الفعّال على الأجهزة الطرفية.</p>
+    </section>
+
+    <section>
+      <h2>اهتماماتي</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>الذكاء المتجسّد</h3>
+          <p>التعلّم الروبوتي، ونماذج الرؤية واللغة والفعل، والانتقال من المحاكاة إلى الواقع، والتحكّم والتخطيط في البيئات الحقيقية.</p>
+        </div>
+        <div class="card">
+          <h3>البنية التحتية للذكاء الاصطناعي</h3>
+          <p>التدريب الموزّع، وجدولة موارد GPU، وأنظمة خدمة النماذج، وتحسين الأداء والتكلفة على نطاق واسع.</p>
+        </div>
+        <div class="card">
+          <h3>الاستدلال الفعّال</h3>
+          <p>ضغط النماذج والتكميم، وتسريع الاستدلال، ونشر النماذج على الأجهزة الطرفية والروبوتات.</p>
+        </div>
+        <div class="card">
+          <h3>البيانات والمحاكاة</h3>
+          <p>بيئات المحاكاة الفيزيائية، وجمع البيانات الروبوتية وإدارتها، وخطوط معالجة البيانات القابلة للتوسّع.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>أمور أتابعها باهتمام</h2>
+      <ul class="list">
+        <li>كيف يمكن للنماذج الكبيرة أن تمنح الروبوتات قدرة أفضل على الفهم والتعميم.</li>
+        <li>تصميم الأنظمة التي تجعل تدريب النماذج ونشرها أسرع وأرخص وأكثر استقرارًا.</li>
+        <li>التكامل بين البرمجيات والعتاد: من الشرائح والمسرّعات إلى المستشعرات والمحرّكات.</li>
+        <li>المشاريع مفتوحة المصدر في مجالي الروبوتات وأنظمة التعلّم الآلي.</li>
+        <li>قراءة الأوراق البحثية الجديدة وتجربة الأدوات التقنية الحديثة.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>المسيرة</h2>
+      <div class="item">
+        <div class="dot"></div>
+        <div>
+          <strong>شركة أنغتاي للذكاء الاصطناعي (شنتشن) المحدودة</strong>
+          <span>العمل الحالي</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="dot"></div>
+        <div>
+          <strong>جامعة هاربين التجارية</strong>
+          <span>التخرّج</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>تواصل معي</h2>
+      <p>يسعدني التواصل مع كل من يهتمّ بالذكاء المتجسّد أو البنية التحتية للذكاء الاصطناعي، لتبادل الأفكار أو التعاون.</p>
+      <div class="links" style="margin-top: 12px;">
+        <a href="https://github.com/ShioyanWan" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <footer>© <span id="y"></span> ShioyanWan · مستضاف على GitHub Pages</footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
